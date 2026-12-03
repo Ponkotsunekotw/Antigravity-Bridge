@@ -1,0 +1,7 @@
+#Tue Nov 17 16:34:39 CST 2026
+base.0=C\:\\Users\\joseph\\Documents\\手機app\\DianaPocket\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes.dex
+base.1=C\:\\Users\\joseph\\Documents\\手機app\\DianaPocket\\app\\build\\intermediates\\dex\\release\\mergeDexRelease\\classes2.dex
+path.0=classes.dex
+path.1=classes2.dex
+renamed.0=classes.dex
+renamed.1=classes2.dex

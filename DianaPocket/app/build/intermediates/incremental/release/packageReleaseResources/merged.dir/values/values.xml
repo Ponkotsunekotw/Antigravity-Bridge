@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Diana Pocket</string>
+    <style name="Theme.DianaCompanion" parent="android:Theme.Material.NoActionBar"/>
+</resources>

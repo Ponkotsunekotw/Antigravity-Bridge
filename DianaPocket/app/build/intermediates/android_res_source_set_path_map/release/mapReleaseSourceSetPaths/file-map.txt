@@ -1,0 +1,8 @@
+com.diana.companion.app-pngs-0 C:\Users\joseph\Documents\手機app\DianaPocket\app\build\generated\res\pngs\release
+com.diana.companion.app-updated_navigation_xml-1 C:\Users\joseph\Documents\手機app\DianaPocket\app\build\generated\updated_navigation_xml\release
+com.diana.companion.app-packageReleaseResources-2 C:\Users\joseph\Documents\手機app\DianaPocket\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.diana.companion.app-packageReleaseResources-3 C:\Users\joseph\Documents\手機app\DianaPocket\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.diana.companion.app-release-4 C:\Users\joseph\Documents\手機app\DianaPocket\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.diana.companion.app-main-5 C:\Users\joseph\Documents\手機app\DianaPocket\app\src\main\res
+com.diana.companion.app-release-6 C:\Users\joseph\Documents\手機app\DianaPocket\app\src\release\res
+gradleHome-0 C:\Users\joseph\.gradle

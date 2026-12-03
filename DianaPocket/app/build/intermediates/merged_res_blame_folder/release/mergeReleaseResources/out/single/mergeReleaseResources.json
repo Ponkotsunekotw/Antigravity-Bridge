@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.diana.companion.app-main-48:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/xml_file_paths.xml.flat",
+        "source": "com.diana.companion.app-main-48:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/drawable-nodpi_ic_launcher_foreground.png.flat",
+        "source": "com.diana.companion.app-main-48:/drawable-nodpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.diana.companion.app-main-48:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.diana.companion.app-release-47:/xml_network_security_config.xml.flat",
+        "source": "com.diana.companion.app-main-48:/xml/network_security_config.xml"
+    }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.squadlog.viewer.app-release-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.squadlog.viewer.app-main-48:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.squadlog.viewer.app-release-47:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.squadlog.viewer.app-main-48:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.squadlog.viewer.app-release-47:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.squadlog.viewer.app-main-48:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.squadlog.viewer.app-release-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.squadlog.viewer.app-main-48:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.squadlog.viewer.app-release-47:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.squadlog.viewer.app-main-48:/mipmap-xxxhdpi/ic_launcher.png"
+    }
+]

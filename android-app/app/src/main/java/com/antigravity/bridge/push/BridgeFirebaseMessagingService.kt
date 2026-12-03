@@ -12,6 +12,8 @@ import com.google.firebase.messaging.RemoteMessage
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import okhttp3.MediaType.Companion.toMediaType
+import okhttp3.RequestBody.Companion.toRequestBody
 
 class BridgeFirebaseMessagingService : FirebaseMessagingService() {
 
@@ -29,12 +31,19 @@ class BridgeFirebaseMessagingService : FirebaseMessagingService() {
         if (data["type"] == "server_url_update") {
             val newUrl = (data["server_url"] ?: "").trim().trimEnd('/')
             if (newUrl.isNotBlank()) {
-                SettingsStore(applicationContext).serverUrl = newUrl
+                val settings = SettingsStore(applicationContext)
+                settings.serverUrl = newUrl
                 sendBroadcast(
                     Intent(ACTION_SERVER_URL_UPDATED)
                         .setPackage(packageName)
                         .putExtra(EXTRA_SERVER_URL, newUrl)
                 )
+                val authToken = settings.authToken
+                if (authToken.isNotBlank()) {
+                    CoroutineScope(Dispatchers.IO).launch {
+                        ackUrlToServer(newUrl, authToken)
+                    }
+                }
             }
             return
         }
@@ -113,6 +122,20 @@ class BridgeFirebaseMessagingService : FirebaseMessagingService() {
             val authToken = store.authToken.trim()
             if (serverUrl.isBlank() || authToken.isBlank()) return false
             return BridgeClient().registerFcmToken(serverUrl, authToken, token)
+        }
+
+        private fun ackUrlToServer(serverUrl: String, authToken: String) {
+            runCatching {
+                val client = okhttp3.OkHttpClient()
+                val mediaType = "application/json; charset=utf-8".toMediaType()
+                val body = """{"server_url":"$serverUrl"}""".toRequestBody(mediaType)
+                val req = okhttp3.Request.Builder()
+                    .url("$serverUrl/api/fcm/ack-url")
+                    .header("Authorization", "Bearer $authToken")
+                    .post(body)
+                    .build()
+                client.newCall(req).execute().close()
+            }
         }
     }
 }

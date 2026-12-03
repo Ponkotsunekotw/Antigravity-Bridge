@@ -197,3 +197,28 @@ def test_room_file_upload(client: TestClient, tmp_path: Path, monkeypatch: pytes
     saved = tmp_path / data["attachment_path"]
     assert saved.exists()
     assert saved.read_bytes() == b"hello from android"
+
+
+def test_three_auth_failures_permanent_ban_and_manual_unlock(client: TestClient) -> None:
+    attacker = {"CF-Connecting-IP": "203.0.113.99", "X-Auth-Token": "wrong-token"}
+
+    # 1st and 2nd failures -> 401
+    assert client.get("/api/tasks", headers=attacker).status_code == 401
+    assert client.get("/api/tasks", headers=attacker).status_code == 401
+    # 3rd failure within 24h -> permanently banned (403)
+    assert client.get("/api/tasks", headers=attacker).status_code == 403
+    # Even with valid token, banned IP stays 403 (including /api/health)
+    assert client.get("/api/tasks", headers={"CF-Connecting-IP": "203.0.113.99", **AUTH}).status_code == 403
+    assert client.get("/api/health", headers={"CF-Connecting-IP": "203.0.113.99"}).status_code == 403
+
+    # Remote IP cannot call admin unlock (403)
+    assert client.post(
+        "/api/admin/bans/unlock",
+        headers={"CF-Connecting-IP": "203.0.113.100", **AUTH},
+        json={"ip": "203.0.113.99"},
+    ).status_code == 403
+
+    # Direct ban manager unlock (simulating server hub localhost unlock)
+    client.app.state.ban_manager.unlock(ip="203.0.113.99")
+    assert client.get("/api/tasks", headers={"CF-Connecting-IP": "203.0.113.99", **AUTH}).status_code == 200
+
